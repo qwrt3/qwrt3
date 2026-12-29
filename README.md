@@ -12,6 +12,9 @@
 <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Ig Del Beybi"/>
 <a href="https://wa.me/50764866337">
 <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Mi Wasap"/>
+<a href="https://discord.com/users/wyfxg">
+<img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="dc"/>
+</a>
 </a>
 
 </div>

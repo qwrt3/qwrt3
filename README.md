@@ -3,7 +3,9 @@
 <img src="https://github.com/qwrt3.png" heigt="100" width="100" >
 </div>
 
-<h2 align="center"> Contacto </h2>
+<!-- Y SOLO TEN MI NUMERO TELEFONICO PARA CUANDO TE SIENTAS SOLA -->
+
+<h2 align="center"> Contacto 📞 </h2>
 
 <div align="center">
 <a href="https://instagram.com/lzzin.xyz">
@@ -17,7 +19,7 @@
 <div align="center">
 <img align="right" heigt="100" width="100" src="./Archivos/leonsalioacazar.jpg" alt="El leon salio a espantar mujeres">
 
-  **Hola mido 1.80 me gusta el matcha y escucho teilor suif y apoyo los derechos de la mujeres**
+  **Hola soy Luis mido 1.80 me gusta el matcha y escucho teilor suif y apoyo los derechos de la mujeres.**
  
 </div>
 

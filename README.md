@@ -3,6 +3,12 @@
 <img src="https://github.com/qwrt3.png" heigt="100" width="100" >
 </div>
 
+<h2 align="center"> Sobre Mi 😋 </h2>
+
+<div align="center">
+ 😝 **Me encantan las culonas y tetonas**
+</div>
+
 
 <h1> Estadisticas 📊</h1>
 

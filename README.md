@@ -5,4 +5,4 @@
 <h1> Hola soy qwrt3 🖐️ </h1>
 
 
-<img src=".Archivos/navedisparando.webp">
+<img src="./Archivos/navedisparando.webp">

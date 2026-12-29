@@ -4,5 +4,12 @@
 
 <h1> Hola soy qwrt3 🖐️ </h1>
 
+<h1> Estadisticas 📊</h1>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=qwrt3&theme=dark" width="400" >
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=qwrt3&theme=dark&hide_border=true&include_all_commits=true&count_private=false&layout=compact">
+</div>
+
 
 <img src="./Archivos/navedisparando.webp">

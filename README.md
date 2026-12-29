@@ -3,10 +3,19 @@
 <img src="https://github.com/qwrt3.png" heigt="100" width="100" >
 </div>
 
+<div align="center">
+<a href="https://instagram.com/lzzin.xyz">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Ig Del Beybi"/>
+</a>
+
+</div>
+
 <h2 align="center"> Sobre Mi 😋 </h2>
 
 <div align="center">
+
  😝 **Me encantan las culonas y tetonas**
+ 
 </div>
 
 

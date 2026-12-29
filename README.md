@@ -15,8 +15,9 @@
 <h2 align="center"> Sobre Mi 😋 </h2>
 
 <div align="center">
+<img align="right" heigt="100" width="100" src="./Archivos/leonsalioacazar.jpg" alt="El leon salio a espantar mujeres">
 
- 😝 **Me encantan las culonas y tetonas**
+  **Hola mido 1.80 me gusta el matcha y escucho teilor suif y apoyo los derechos de la mujeres**
  
 </div>
 
